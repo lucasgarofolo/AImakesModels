@@ -1,0 +1,26 @@
+# PROMPT CUBO
+Atue como especialista em Python para Autodesk Fusion. Escreva um script para criar um componente chamado 'Cubo_Calibracao'. O script deve: 1. Criar um sketch no plano XY. 2. Desenhar um retângulo de centro (Center Rectangle) com dimensões de 50 mm x 50 mm originário no ponto (0,0). 3. Extrudar o perfil para cima em uma distância de 50 mm. Use adsk.fusion.FeatureOperations.NewBodyFeatureOperation.
+
+# PROMPT PRISMA TRIÂNGULAR
+Atue como especialista em Python para Autodesk Fusion. Escreva um script para gerar um Prisma Triangular Equilátero. Requisitos: 1. No plano XZ, crie um triângulo equilátero onde cada lado mede 40 mm. 2. O centro do triângulo deve estar alinhado com a origem. 3. Realize uma extrusão de 60 mm a partir do perfil criado. Garanta que o script defina as unidades como milímetros antes de iniciar a geometria.
+
+# PROMPT CILINDRO
+Atue como especialista em Python para Autodesk Fusion. Crie um script que gere um Cilindro Técnico. Especificações: 1. No plano XY, crie um círculo com diâmetro de 30 mm centralizado na origem. 2. Extrude este círculo em 100 mm. 3. Após a extrusão, aplique um Fillet (arredondamento) de 2 mm em ambas as arestas circulares (superior e inferior). O script deve identificar as arestas do corpo recém-criado para aplicar o comando de fillet automaticamente.
+
+# PROMPT PRODUTO
+Atue como um especialista em automação de CAD e Python para Autodesk Fusion. 
+Escreva um script Python completo para criar dois componentes distintos em um novo design: uma Prensa de Hambúrguer (Aro) e uma Tampa (Prensador), com base nas seguintes especificações técnicas:
+1. Requisitos Gerais
+- Use o sistema de unidades em milímetros (mm).
+- Crie dois componentes separados no mesmo arquivo: 'Aro' e 'Tampa'.
+2. Geometria do Aro (Componente 1)
+Base: Um disco circular com diâmetro de 104 mm e altura (extrusão) de 3 mm.
+Parede Lateral: Sobre a face superior da base, crie um anel com diâmetro externo de 104 mm e diâmetro interno de 100 mm.
+Altura da Parede: A extrusão da parede deve ter 22 mm (resultando em uma altura total de 25 mm a partir do chão).
+3. Geometria da Tampa (Componente 2)
+Corpo da Tampa: Um disco circular com diâmetro de 99.5 mm e espessura de 4 mm.
+Pegador Central: No centro da face superior da tampa, crie um cilindro com diâmetro de 20 mm e altura de 20 mm.
+4. Instruções de Scripting (Fusion API)
+Certifique-se de que o script trate erros básicos (como o design não estar ativo).
+Use adsk.fusion.FeatureOperations.NewComponentBodyOperation para manter as partes organizadas.
+Inclua comentários explicando cada etapa da criação dos perfis (sketches) e extrusões.
